@@ -1,0 +1,100 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  color: #333;
+}
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f8f5f0;
+}
+#main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+#title {
+  color: #174e4d;
+  font-size: 2.5rem;
+}
+#img-div {
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 30px;
+}
+#image {
+  max-width: 100%;
+  height: 500px;
+  display: block;
+  margin: 0 auto;
+  border-radius: 8px;
+}
+#img-caption {
+  margin-top: 10px;
+  font-size: 0.95rem;
+  color: #555;
+}
+#tribute-info h2,
+#tribute-info h3 {
+  color: #174e4d;
+}
+#events {
+  margin-top: 2.5px;
+}
+#teach {
+  margin-top: 3px;
+}
+#tribute-info ul {
+  margin-left: 20px;
+}
+blockquote {
+  background-color: #e8f5e9;
+  border-left: 5px solid #174e4d;
+  padding: 15px 20px;
+  font-style: italic;
+  margin: 20px 0 25px 0;
+}
+#tribute-link {
+  color: #daa520;
+  font-weight: 600;
+  text-underline-offset: 1.2px;
+}
+#my-name {
+  text-underline-offset: 1.14px;
+  font-style: italic;
+}
+footer {
+  text-align: center;
+  margin-top: 30px;
+  color: #555;
+  font-size: 0.8rem;
+}
+@media (max-width: 600px) {
+  #title {
+    font-size: 2rem;
+  }
+  #main {
+    padding: 15px;
+  }
+  #img-caption {
+    font-size: 0.75rem;
+  }
+  #image {
+    height: 400px;
+  }
+  header p {
+    font-size: 0.8rem;
+  }
+  body {
+    font-size: 0.9rem;
+  }
+  footer {
+    font-size: 0.7rem;
+  }
+}
