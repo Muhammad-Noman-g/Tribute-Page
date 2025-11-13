@@ -75,6 +75,9 @@ footer {
   color: #555;
   font-size: 0.8rem;
 }
+#reference {
+  text-decoration: none;
+}
 @media (max-width: 600px) {
   #title {
     font-size: 2rem;
